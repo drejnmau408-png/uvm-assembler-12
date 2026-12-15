@@ -5,3 +5,5 @@ python src\interpreter.py out.bin --dump dump.csv --start 0 --end 25
 
 python src/main.py vector7.asm -- bynary vector7.bin
 python src/interpreter.py vector7.bin --dump vector7_dump.csv --start 20 --end 26
+
+'''
