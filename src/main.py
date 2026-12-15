@@ -44,7 +44,7 @@ def parse_asm(text):
             "opcode": info["opcode"],
             "size": info["size"],
             "arg": arg_val,
-        })
+        })    
     return result
 
 
